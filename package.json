@@ -1,0 +1,83 @@
+{
+  "name": "dsh-go-ark-afp",
+  "version": "0.2.0",
+  "license": "MIT",
+  "author": "wangxinkai911-sys",
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "火山方舟 Agent Plan 的 AFP 用量与模型调用量（Token / 图片）原生状态条和面板，内置 Ark CLI 登录与取数。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wangxinkai911-sys/dsh-go-ark-afp.git"
+  },
+  "homepage": "https://github.com/wangxinkai911-sys/dsh-go-ark-afp#readme",
+  "bugs": {
+    "url": "https://github.com/wangxinkai911-sys/dsh-go-ark-afp/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "dsh-go",
+    "volcengine",
+    "ark",
+    "agent-plan",
+    "afp"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "方舟 AFP 用量",
+      "en": "Ark AFP usage"
+    },
+    "icon": "chart",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "afp-strip",
+          "icon": "coin",
+          "panel": "afp-panel"
+        }
+      ],
+      "panels": [
+        {
+          "id": "afp-panel",
+          "title": {
+            "zh": "方舟 AFP 与调用量",
+            "en": "Ark AFP & usage"
+          },
+          "icon": "chart",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  },
+  "optionalDependencies": {
+    "@volcengine/ark-cli-darwin-arm64": "1.0.113",
+    "@volcengine/ark-cli-darwin-x64": "1.0.113",
+    "@volcengine/ark-cli-linux-arm64": "1.0.113",
+    "@volcengine/ark-cli-linux-x64": "1.0.113",
+    "@volcengine/ark-cli-win32-arm64": "1.0.113",
+    "@volcengine/ark-cli-win32-x64": "1.0.113"
+  }
+}

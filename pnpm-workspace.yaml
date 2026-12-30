@@ -1,0 +1,8 @@
+minimumReleaseAgeExclude:
+  - '@volcengine/ark-cli-darwin-arm64@1.0.113'
+  - '@volcengine/ark-cli-darwin-x64@1.0.113'
+  - '@volcengine/ark-cli-linux-arm64@1.0.113'
+  - '@volcengine/ark-cli-linux-x64@1.0.113'
+  - '@volcengine/ark-cli-win32-arm64@1.0.113'
+  - '@volcengine/ark-cli-win32-x64@1.0.113'
+  - '@volcengine/ark-cli@1.0.113'

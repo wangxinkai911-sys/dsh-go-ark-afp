@@ -1,0 +1,89 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      qrcode-generator:
+        specifier: ^2.0.4
+        version: 2.0.4
+    optionalDependencies:
+      '@volcengine/ark-cli-darwin-arm64':
+        specifier: 1.0.113
+        version: 1.0.113
+      '@volcengine/ark-cli-darwin-x64':
+        specifier: 1.0.113
+        version: 1.0.113
+      '@volcengine/ark-cli-linux-arm64':
+        specifier: 1.0.113
+        version: 1.0.113
+      '@volcengine/ark-cli-linux-x64':
+        specifier: 1.0.113
+        version: 1.0.113
+      '@volcengine/ark-cli-win32-arm64':
+        specifier: 1.0.113
+        version: 1.0.113
+      '@volcengine/ark-cli-win32-x64':
+        specifier: 1.0.113
+        version: 1.0.113
+
+packages:
+
+  '@volcengine/ark-cli-darwin-arm64@1.0.113':
+    resolution: {integrity: sha512-dK1gbzoaAqrCCGbNDkHtkUoy3grC+EoQDdqyOjjhvtLwxuxgCjvfOQhxB/kx+SCVZobbVgzCVRTl8J8wUXmmRQ==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@volcengine/ark-cli-darwin-x64@1.0.113':
+    resolution: {integrity: sha512-Gp9HEWiSmTshBQVZhGytUgOCEcfEftWY+ftqG3gIUSF5D5DbxmjSjTxyFl/pF7wTfj4HTZsmwLf1INZQpvSSYQ==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@volcengine/ark-cli-linux-arm64@1.0.113':
+    resolution: {integrity: sha512-dexhrJBW94nd4y7pnPr7kiiSXRJ7+UXo+cJit9ziXwkIwFXFB9Ie+LlDiD6uGTldLJyGxQgNPU+FaI2EUDb+QQ==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@volcengine/ark-cli-linux-x64@1.0.113':
+    resolution: {integrity: sha512-qyOQ8Ea557LbYKngzmTA+eFHh8lTqAQV2SXoTTHVFdJUCmvZPlLcc+pYsp3Sr/AiKgQJ/g/MUjZiFiAU5c5cZw==}
+    cpu: [x64]
+    os: [linux]
+
+  '@volcengine/ark-cli-win32-arm64@1.0.113':
+    resolution: {integrity: sha512-mK+sleOl7uN/gHmWzxgBdO+oRNqnOirvhwMDkVawsIyY1oX2ul/Xeiz92yDKgdjDSj78ouATKQOWwVqV9l5CHQ==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@volcengine/ark-cli-win32-x64@1.0.113':
+    resolution: {integrity: sha512-V1/gmnomg0dyv5+wqbzNa1oSsPJgnFtVNLjSd2PK6fUYEQNFm6yjXejIhLa5Td5kbRwQ7ELieIZJV54MTw0mag==}
+    cpu: [x64]
+    os: [win32]
+
+  qrcode-generator@2.0.4:
+    resolution: {integrity: sha512-mZSiP6RnbHl4xL2Ap5HfkjLnmxfKcPWpWe/c+5XxCuetEenqmNFf1FH/ftXPCtFG5/TDobjsjz6sSNL0Sr8Z9g==}
+
+snapshots:
+
+  '@volcengine/ark-cli-darwin-arm64@1.0.113':
+    optional: true
+
+  '@volcengine/ark-cli-darwin-x64@1.0.113':
+    optional: true
+
+  '@volcengine/ark-cli-linux-arm64@1.0.113':
+    optional: true
+
+  '@volcengine/ark-cli-linux-x64@1.0.113':
+    optional: true
+
+  '@volcengine/ark-cli-win32-arm64@1.0.113':
+    optional: true
+
+  '@volcengine/ark-cli-win32-x64@1.0.113':
+    optional: true
+
+  qrcode-generator@2.0.4: {}
